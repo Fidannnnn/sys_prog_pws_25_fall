@@ -1,0 +1,2 @@
+ok this is a test file
+second line just to make sure it works
